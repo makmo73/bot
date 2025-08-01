@@ -1,0 +1,45 @@
+2025/08/01-15:14:44.391 3b80 Reusing MANIFEST C:\Users\massi\Downloads\bot\nike_session\Default\Local Storage\leveldb/MANIFEST-000001
+2025/08/01-15:14:44.398 3b80 Recovering log #3
+2025/08/01-15:14:44.398 3b80 Level-0 table #3: started
+2025/08/01-15:14:44.401 3b80 Level-0 table #3: 26021 bytes OK
+2025/08/01-15:14:44.402 3b80 Recovering log #4
+2025/08/01-15:14:44.403 3b80 Level-0 table #4: started
+2025/08/01-15:14:44.409 3b80 Level-0 table #4: 25907 bytes OK
+2025/08/01-15:14:44.412 3b80 Delete type=0 #3
+2025/08/01-15:14:44.412 3b80 Delete type=0 #4
+2025/08/01-15:14:44.413 3b80 Delete type=2 #5
+2025/08/01-15:15:40.100 713c Level-0 table #7: started
+2025/08/01-15:15:40.105 713c Level-0 table #7: 25462 bytes OK
+2025/08/01-15:15:40.106 713c Delete type=0 #5
+2025/08/01-15:15:44.419 713c Level-0 table #9: started
+2025/08/01-15:15:44.422 713c Level-0 table #9: 26662 bytes OK
+2025/08/01-15:15:44.423 713c Delete type=0 #6
+2025/08/01-15:15:44.424 713c Compacting 4@0 + 0@1 files
+2025/08/01-15:15:44.427 713c Generated table #10@0: 46 keys, 28047 bytes
+2025/08/01-15:15:44.427 713c Compacted 4@0 + 0@1 files => 28047 bytes
+2025/08/01-15:15:44.428 713c compacted to: files[ 0 1 0 0 0 0 0 ]
+2025/08/01-15:15:44.429 713c Delete type=2 #3
+2025/08/01-15:15:44.429 713c Delete type=2 #4
+2025/08/01-15:15:44.429 713c Delete type=2 #7
+2025/08/01-15:15:44.429 713c Delete type=2 #9
+2025/08/01-15:19:08.132 713c Level-0 table #12: started
+2025/08/01-15:19:08.136 713c Level-0 table #12: 25092 bytes OK
+2025/08/01-15:19:08.138 713c Delete type=0 #8
+2025/08/01-15:19:13.697 713c Level-0 table #14: started
+2025/08/01-15:19:13.702 713c Level-0 table #14: 24721 bytes OK
+2025/08/01-15:19:13.703 713c Delete type=0 #11
+2025/08/01-15:20:41.397 713c Level-0 table #16: started
+2025/08/01-15:20:41.404 713c Level-0 table #16: 23978 bytes OK
+2025/08/01-15:20:41.405 713c Delete type=0 #13
+2025/08/01-15:20:47.468 713c Level-0 table #18: started
+2025/08/01-15:20:47.479 713c Level-0 table #18: 24722 bytes OK
+2025/08/01-15:20:47.481 713c Delete type=0 #15
+2025/08/01-15:20:47.482 713c Compacting 4@0 + 1@1 files
+2025/08/01-15:20:47.486 713c Generated table #19@0: 45 keys, 27765 bytes
+2025/08/01-15:20:47.486 713c Compacted 4@0 + 1@1 files => 27765 bytes
+2025/08/01-15:20:47.487 713c compacted to: files[ 0 1 0 0 0 0 0 ]
+2025/08/01-15:20:47.487 713c Delete type=2 #10
+2025/08/01-15:20:47.488 713c Delete type=2 #12
+2025/08/01-15:20:47.488 713c Delete type=2 #14
+2025/08/01-15:20:47.488 713c Delete type=2 #16
+2025/08/01-15:20:47.488 713c Delete type=2 #18

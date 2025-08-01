@@ -1,0 +1,15 @@
+# Browser automation
+selenium==4.15.2
+webdriver-manager==4.0.1
+
+# Configuration management
+python-dotenv==1.0.0
+
+# Network & API
+requests==2.31.0
+
+# Email handling (2FA)
+imapclient==3.0.1
+
+# Optional: Additional utilities
+beautifulsoup4==4.12.2

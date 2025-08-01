@@ -1,0 +1,49 @@
+[15944:24572:0801/152527.807:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:202] No machine level policy manager exists.
+[15944:24572:0801/152529.655:INFO:CONSOLE:14] "document.domain mutation is ignored because the surrounding agent cluster is origin-keyed.", source: https://www.nike.com/static/uxf/guest-session-html/index.html (14)
+[15944:24572:0801/152530.034:INFO:CONSOLE:2] "NikeDotcomNav: Initializing.", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.035:INFO:CONSOLE:2] "NikeDotcomNav: Mounting.", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.067:INFO:CONSOLE:2] "Mounted global nav", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.251:INFO:CONSOLE:2] "VIDEOJS: WARN: Using the tech directly can be dangerous. I hope you know what you're doing.
+See https://github.com/videojs/video.js/issues/2617 for more info.
+", source: https://www.nike.com/it (2)
+[3880:3672:0801/152530.335:WARNING:net\spdy\spdy_session.cc:3054] Received HEADERS for invalid stream 3
+[3880:3672:0801/152530.357:WARNING:net\spdy\spdy_session.cc:3054] Received HEADERS for invalid stream 5
+[3880:3672:0801/152530.379:WARNING:net\spdy\spdy_session.cc:3054] Received HEADERS for invalid stream 7
+[3880:3672:0801/152530.473:WARNING:net\spdy\spdy_session.cc:3054] Received HEADERS for invalid stream 15
+[3880:3672:0801/152530.513:WARNING:net\spdy\spdy_session.cc:3054] Received HEADERS for invalid stream 17
+[3880:3672:0801/152530.522:WARNING:net\spdy\spdy_session.cc:3054] Received HEADERS for invalid stream 19
+[3880:3672:0801/152530.606:WARNING:net\spdy\spdy_session.cc:3054] Received HEADERS for invalid stream 21
+[3880:3672:0801/152530.606:WARNING:net\spdy\spdy_session.cc:3054] Received HEADERS for invalid stream 23
+[15944:24572:0801/152530.692:INFO:CONSOLE:2] "VIDEOJS: WARN: Using the tech directly can be dangerous. I hope you know what you're doing.
+See https://github.com/videojs/video.js/issues/2617 for more info.
+", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.962:INFO:CONSOLE:2] "[EmbeddedServiceBootstrap] Warning: EmbeddedService Messaging Bootstrap may not function correctly with this native JS function modified: document.addEventListener", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.962:INFO:CONSOLE:2] "[EmbeddedServiceBootstrap] Warning: EmbeddedService Messaging Bootstrap may not function correctly with this native JS function modified: document.removeEventListener", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.962:INFO:CONSOLE:2] "[EmbeddedServiceBootstrap] Warning: EmbeddedService Messaging Bootstrap may not function correctly with this native JS function modified: window.addEventListener", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.962:INFO:CONSOLE:2] "[EmbeddedServiceBootstrap] Warning: EmbeddedService Messaging Bootstrap may not function correctly with this native JS function modified: window.clearTimeout", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.962:INFO:CONSOLE:2] "[EmbeddedServiceBootstrap] Warning: EmbeddedService Messaging Bootstrap may not function correctly with this native JS function modified: window.removeEventListener", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.962:INFO:CONSOLE:2] "[EmbeddedServiceBootstrap] Warning: EmbeddedService Messaging Bootstrap may not function correctly with this native JS function modified: window.setInterval", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.962:INFO:CONSOLE:2] "[EmbeddedServiceBootstrap] Warning: EmbeddedService Messaging Bootstrap may not function correctly with this native JS function modified: window.setTimeout", source: https://www.nike.com/it (2)
+[15944:24572:0801/152530.962:INFO:CONSOLE:2] "[EmbeddedServiceBootstrap] Warning: EmbeddedService Messaging Bootstrap may not function correctly with this native JS function modified: window.fetch", source: https://www.nike.com/it (2)
+[3272:16084:0801/152531.919:INFO:third_party\blink\renderer\modules\peerconnection\peer_connection_dependency_factory.cc:802] Running WebRTC with a combined Network and Worker thread.
+[3880:3672:0801/152532.086:WARNING:net\dns\host_resolver_dns_task.cc:938] Address list empty after RFC3484 sort
+[3880:3672:0801/152532.172:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.l.google.com., errorcode: -105
+[3272:12316:0801/152532.173:WARNING:third_party\webrtc\p2p\base\stun_port.cc:455] Port[2967400:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[15944:24572:0801/152533.515:INFO:CONSOLE:2] "Received the onEmbeddedMessagingReady event…", source: https://www.nike.com/it (2)
+[15944:24572:0801/152533.721:INFO:CONSOLE:0] "Refused to execute script from 'https://4171764.fls.doubleclick.net/www.googleadservices.com/pagead/conversion.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled.", source: https://4171764.fls.doubleclick.net/activityi;dc_pre=CNHwqInb6Y4DFSEzVQgdyNoJpw;src=4171764;type=category;cat=pdppages;ord=9630598545707;npa=0;auiddc=1315672982.1754054063;u1=it;u2=it_it;u3=homepage;u4=%2Fit;u5=0;u6=;u7=;u8=it_it;u9=;u10=;u11=;u12=0;u13=0;u14=eur;u15=;u16=;u17=https%3A%2F%2Fwww.nike.com%2Fit;u18=;u19=;u20=;u21=;u22=;u23=;u24=;u25=it;u26=eur;u27=0;u28=Desktop;u29=0;u30=;u31=;u32=;u33=;u34=;u35=false;u36=it_it;u37=eur;u38=N;u39=;u40=;u41=0;u42=;u43=0;u44=;u45=;u47=;u48=0;u49=Not%20Available;u50=N;u51=0;u52=null;u53=;u54=;u55=;u56=0;u57=;u58=0;u59=0;u60=https%3A%2F%2Fwww.nike.com%2Fit;u61=N;ps=1;pcor=1356334558;uaa=x86;uab=64;uafvl=Not)A%253BBrand%3B8.0.0.0%7CChromium%3B138.0.7204.183%7CGoogle%2520Chrome%3B138.0.7204.183;uamb=0;uam=;uap=Windows;uapv=19.0.0;uaw=0;pscdl=noapi;frm=0;_tu=KlA;gtm=45fe57u1v9190996969z8831367757za200zd9190996969;gcs=G111;gcd=13v3v3v2v5l1;dma_cps=syphamo;dma=1;dc_fmt=1;tag_exp=101509157~103233427~104684208~104684211~104948813~105087538~105087540~105103161~105103163;epver=2;~oref=https%3A%2F%2Fwww.nike.com%2Fit? (0)
+[15944:24572:0801/152533.978:INFO:CONSOLE:0] "Potential permissions policy violation: ch-ua-model is not allowed in this document.", source:  (0)
+[15944:24572:0801/152533.978:INFO:CONSOLE:0] "Potential permissions policy violation: ch-ua-platform-version is not allowed in this document.", source:  (0)
+[15944:24572:0801/152533.978:INFO:CONSOLE:0] "Potential permissions policy violation: ch-ua-full-version-list is not allowed in this document.", source:  (0)
+[3880:3672:0801/152534.343:WARNING:net\spdy\spdy_session.cc:3054] Received HEADERS for invalid stream 1
+[15944:24572:0801/152534.829:INFO:CONSOLE:2] "[OPTIMIZELY] - WARN  2025-08-01T13:25:34.831Z Invalid eventBatchSize undefined, defaulting to 10", source: https://accounts.nike.com/static/e71c63a4-fdd9-4be3-9061-ec92a9471ad3/js/938.23933c0a.js (2)
+[15944:24572:0801/152534.829:INFO:CONSOLE:2] "[OPTIMIZELY] - WARN  2025-08-01T13:25:34.832Z Invalid eventFlushInterval undefined, defaulting to 1000", source: https://accounts.nike.com/static/e71c63a4-fdd9-4be3-9061-ec92a9471ad3/js/938.23933c0a.js (2)
+[15944:24572:0801/152534.836:INFO:CONSOLE:2] "[OPTIMIZELY] - INFO  2025-08-01T13:25:34.834Z PROJECT_CONFIG: Skipping JSON schema validation.", source: https://accounts.nike.com/static/e71c63a4-fdd9-4be3-9061-ec92a9471ad3/js/938.23933c0a.js (2)
+[3272:16084:0801/152535.826:INFO:third_party\blink\renderer\modules\peerconnection\peer_connection_dependency_factory.cc:802] Running WebRTC with a combined Network and Worker thread.
+[3272:12316:0801/152535.870:WARNING:third_party\webrtc\media\engine\webrtc_voice_engine.cc:807] Attempting to stop aecdump when no audio processing module is present
+[3880:3672:0801/152535.965:WARNING:net\dns\host_resolver_dns_task.cc:938] Address list empty after RFC3484 sort
+[3880:3672:0801/152535.967:ERROR:services\network\p2p\socket_manager.cc:137] Failed to resolve address for stun.l.google.com., errorcode: -105
+[3272:12316:0801/152535.970:WARNING:third_party\webrtc\p2p\base\stun_port.cc:455] Port[2967900:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[15944:24572:0801/152536.308:INFO:CONSOLE:0] "Access to XMLHttpRequest at 'https://reporting.cdndex.io/error' from origin 'https://accounts.nike.com' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.", source: https://accounts.nike.com/149e9513-01fa-4fb0-aad4-566afd725d1b/2d206a39-8ed7-437e-a3be-862e0f06eea3/fp?x-kpsdk-v=j-1.1.0 (0)
+[15944:24536:0801/152538.507:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[15944:24536:0801/152600.671:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[3272:12316:0801/152609.855:WARNING:third_party\webrtc\media\engine\webrtc_voice_engine.cc:807] Attempting to stop aecdump when no audio processing module is present
